@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The halogenOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="custom.oplus.imsshim">
+
+    <application>
+        <library android:name="ims-shim" />
+        <meta-data
+            android:name="custom.runtime_app_overlay.target"
+            android:value="org.codeaurora.ims" />
+    </application>
+</manifest>

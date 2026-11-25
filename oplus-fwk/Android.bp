@@ -9,10 +9,10 @@ package {
     default_applicable_licenses: ["hardware_oplus_license"],
 }
 
-java_library {
-    name: "oplus-fwk",
-    installable: true,
+android_app {
+    name: "ims-shim",
     vendor: true,
+    certificate: "platform",
 
     srcs: [
         "src/**/*.aidl",
@@ -20,4 +20,8 @@ java_library {
     ],
 
     sdk_version: "current",
+
+    optimize: {
+        enabled: false,
+    },
 }
