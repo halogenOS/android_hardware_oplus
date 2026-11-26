@@ -18,9 +18,9 @@ license {
     license_text: [":Apache-2.0-License-Text"],
 }
 
-// The files from Qualcomm and The Linux Foundation in aidl/vibrator/qti, whose disclaimer starts
-// with THIS SOFTWARE IS PROVIDED "AS IS". The license text holds the copyright lines of those
-// files.
+// The files from Qualcomm and The Linux Foundation in aidl/vibrator/qti and overlay/qssi, whose
+// disclaimer starts with THIS SOFTWARE IS PROVIDED "AS IS". The license text holds the copyright
+// lines of those files.
 license {
     name: "hardware_oplus_bsd_3_clause_as_is_license",
     visibility: [":__subpackages__"],
@@ -28,11 +28,11 @@ license {
     license_text: ["LICENSE_BSD-3-Clause-as-is"],
 }
 
-// The files of the stock firmware of the phones.
 license {
-    name: "hardware_oplus_unfree_license",
+    name: "hardware_oplus_not_a_contribution_license",
     visibility: [":__subpackages__"],
-    license_kinds: ["unfree"],
+    license_kinds: ["legacy_not_a_contribution"],
+    license_text: ["LICENSE_Not-a-Contribution"],
 }
 
 prebuilt_hidl_interfaces {

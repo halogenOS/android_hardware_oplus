@@ -4,7 +4,11 @@
 //
 
 package {
-    default_applicable_licenses: ["//hardware/oplus:hardware_oplus_unfree_license"],
+    default_applicable_licenses: [
+        "//hardware/oplus:hardware_oplus_bsd_3_clause_as_is_license",
+        "//hardware/oplus:hardware_oplus_license",
+        "//hardware/oplus:hardware_oplus_not_a_contribution_license",
+    ],
 }
 
 runtime_resource_overlay {
